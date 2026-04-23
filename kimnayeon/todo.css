@@ -1,0 +1,127 @@
+@font-face {
+    font-family: 'OngleipParkDahyeon';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2411-3@1.0/Ownglyph_ParkDaHyun.woff2') format('woff2');
+    font-weight: normal;
+    font-display: swap;
+}
+
+body {
+    font-family: 'OngleipParkDahyeon', sans-serif;
+    /* css 조건 2 */
+    background-color: #f0f2f5; 
+    margin: 0;
+    /* css 조건 1 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    /* css 조건 5: */
+    width: 90%;
+    max-width: 400px;
+    padding: 20px;
+    /* css 조건 2 */
+    background-color: white;
+    border: 2px solid #333;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#header {
+    text-align: center;
+    font-size: 40px; 
+    margin-bottom: 20px;
+}
+
+#todoInput, #buttonst, #todoList li {
+    font-size: 20px; 
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#todoInput {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+/* css 조건 3 */
+#buttonst {
+    background-color: cadetblue;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#buttonst:hover {
+    background-color: #4b7d7e;
+}
+
+#todoList {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+#todoList li {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    /* css 조건 4 */
+    border-bottom: 1px solid #eee;
+}
+
+.todo-checkbox {
+    margin-right: 10px;
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+}
+
+#todoList li button {
+    background: none;
+    border: none;
+    color: #ff6b6b;
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: auto;
+}
+
+
+/* css 조건 5 */
+@media screen and (max-width: 768px) {
+    .container {
+        width: 80%;
+    }
+
+    #header {
+        font-size: 28px;
+    }
+
+    #todoInput, #buttonst, #todoList li {
+        font-size: 17px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .container {
+        width: 100%;
+    }
+
+    #header {
+        font-size: 22px;
+    }
+
+    #todoInput, #buttonst, #todoList li {
+        font-size: 15px;
+    }
+}
